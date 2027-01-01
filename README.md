@@ -44,7 +44,10 @@ flowchart TB
 
 - [為什麼這樣選](docs/decisions.md)：每個決定的好處和代價
 - [壞掉的時候會發生什麼事](docs/when-it-breaks.md)：從發現問題到恢復
+- [怎麼跟 Claude Code 一起維護](docs/with-claude-code.md)：分工、規矩、哪些事要先問人
 - [踩過的坑](docs/lessons.md)：停機 17 小時之類的事
+
+可以直接複製的範本：[給 AI 讀的備忘](templates/CLAUDE.template.md)、[多個對話的看板](templates/WORKING.template.md)
 
 ## 想照著做的話
 
