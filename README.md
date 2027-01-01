@@ -8,29 +8,13 @@
 
 ```mermaid
 flowchart TB
-  U["訪客的手機、電腦"] --> CF["Cloudflare<br>網域、擋掉壞流量<br>後面壞掉時換上停機頁"]
-  CF --> R
-
-  subgraph home["家裡"]
-    direction TB
-    subgraph R["4G 路由器：門口"]
-      direction LR
-      P["反向代理<br>看網址決定送去哪"]
-      S["單一登入"]
-      W["官網"]
-      M["狀態頁和監測"]
-    end
-    subgraph N["小電腦：做事的地方"]
-      direction LR
-      A["各個網站<br>一個網站一個服務"]
-      G["Minecraft<br>一台伺服器一個容器"]
-      E["信箱"]
-    end
-    R --> N
-  end
-
-  N -. "每天加密備份" .-> B["雲端硬碟"]
+  U["訪客的手機、電腦"] --> CF["<b>Cloudflare</b><br>網域、擋掉壞流量<br>後面壞掉時換上停機頁"]
+  CF --> R["<b>4G 路由器：門口</b><br>反向代理，看網址決定送去哪<br>單一登入<br>官網<br>狀態頁和監測"]
+  R --> N["<b>小電腦：做事的地方</b><br>各個網站，一個網站一個服務<br>Minecraft，一台伺服器一個容器<br>信箱"]
+  N -. "每天加密備份" .-> B["<b>雲端硬碟</b>"]
 ```
+
+路由器和小電腦都在家裡，其他的在外面。
 
 ## 五個原則
 
